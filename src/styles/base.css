@@ -1,0 +1,46 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface-950 font-sans text-surface-200 antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--accent-400));
+  outline-offset: 2px;
+}
+
+::selection {
+  background: rgb(var(--accent-500) / 0.3);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.numeric {
+  font-variant-numeric: tabular-nums;
+}
+
+.cursor-glow {
+  background: radial-gradient(
+    circle,
+    rgb(var(--accent-400) / 0.055) 0%,
+    rgb(var(--accent-400) / 0.017) 40%,
+    rgb(var(--accent-400) / 0) 78%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

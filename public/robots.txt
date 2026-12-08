@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://31madA.github.io/sitemap.xml

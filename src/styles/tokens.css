@@ -1,0 +1,43 @@
+:root {
+  color-scheme: dark light;
+
+  --surface-950: 8 12 18;
+  --surface-900: 13 18 26;
+  --surface-800: 20 27 38;
+  --surface-700: 30 40 54;
+  --surface-500: 100 116 139;
+  --surface-400: 148 163 184;
+  --surface-300: 203 213 225;
+  --surface-200: 226 232 240;
+  --surface-100: 241 245 249;
+
+  --accent-400: 34 211 238;
+  --accent-500: 6 182 212;
+  --accent-600: 8 145 178;
+
+  --ok: 52 211 153;
+  --warn: 251 191 36;
+  --danger: 248 113 113;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --surface-950: 248 250 252;
+    --surface-900: 241 245 249;
+    --surface-800: 226 232 240;
+    --surface-700: 203 213 225;
+    --surface-500: 100 116 139;
+    --surface-400: 71 85 105;
+    --surface-300: 51 65 85;
+    --surface-200: 30 41 59;
+    --surface-100: 15 23 42;
+
+    --accent-400: 8 145 178;
+    --accent-500: 6 182 212;
+    --accent-600: 14 116 144;
+
+    --ok: 5 150 105;
+    --warn: 202 138 4;
+    --danger: 220 38 38;
+  }
+}
